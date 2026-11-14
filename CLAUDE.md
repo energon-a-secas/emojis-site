@@ -59,7 +59,7 @@ Inline `on*=` attributes, in HTML or in JS strings, are refused by the policy: u
 
 ## Adding Emojis
 
-**Static (hardcoded):** Place the file in `emojis/<category>/`, add an entry to the `EMOJIS` array in `index.html` with the next sequential `id`, and update the count in `<title>`, `<meta name="description">`, and `.header-subtitle`. Then re-stamp the script hash in the CSP (see above), or the whole page stops working.
+**Static (hardcoded):** Place the file in `emojis/<category>/`, add an entry to the `EMOJIS` array in `index.html` with the next sequential `id`, then re-stamp the script hash in the CSP (see above), or the whole page stops working. No count is typed anywhere: the title, meta, subtitle and search placeholder are count-free, the category chips compute theirs, and the result line speaks only while a filter or a search narrows the grid.
 
 **Dynamic (via UI):** Use the Upload panel with the `UPLOAD_PASSWORD` Convex env var set.
 
